@@ -1,7 +1,7 @@
 
 ---
 
-# 项目名称：智付分发 (Alipay Multi-Distributor)
+# 点子1：智付分发 (Alipay Multi-Distributor)
 
 ### 一、 产品定位
 
